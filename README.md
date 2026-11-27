@@ -1,18 +1,30 @@
-# Hi, I'm Anthony 👋
+# Hi, I'm Anthony Reddy 👋
 
-**Junior AI Engineer | Backend Systems | Practical AI**
+**Junior AI Engineer | Speech AI · Local LLMs · Multimodal Pipelines**
 
-I build software projects across AI, backend development, and data visualization. I’m interested in reliable systems and useful applications of AI.
+I build practical AI applications with an emphasis on local-first inference, speech processing, and reliable backend workflows. I bring hands-on Python experience alongside more than four years in enterprise database operations at Tata Consultancy Services.
 
 ## Featured projects
 
-- [HirePulse AI](https://github.com/anthonyred/HirePulse-AI) — Career and hiring intelligence project. Its broader multi-app architecture is documented as a planned roadmap in the [portfolio page](https://github.com/anthonyred/HirePulse-AI/blob/main/PORTFOLIO.md).
-- [ShopLedger](https://github.com/anthonyred/ShopLedger) — Wholesale and retail billing, inventory, invoicing, and customer ledger application.
-- [GDP Dashboard](https://github.com/anthonyred/gdp-dashboard) — Data visualization project.
+- [HirePulse AI](https://github.com/anthonyred/HirePulse-AI) — Resume review and semantic ATS matching with PII masking and selectable local or cloud inference. The broader multi-app architecture is documented separately as a planned roadmap.
+- [ShopLedger](https://github.com/anthonyred/ShopLedger) — Billing, inventory, invoicing, and customer ledger application.
+- [GDP Dashboard](https://github.com/anthonyred/gdp-dashboard) — Streamlit data visualization of country GDP.
 
-## Areas of interest
+## Technical focus
 
-AI/LLM applications · Backend engineering · REST APIs · Data visualization
+- **Languages:** Python, SQL, PowerShell, Bash
+- **Speech and ML:** faster-whisper, PyTorch, Hugging Face, Sentence-Transformers, CUDA
+- **LLM engineering:** Ollama, Groq API, prompt engineering, structured extraction, semantic search, quantization
+- **Backend and data:** FastAPI, Streamlit, MongoDB Atlas, SQLite, Docker
+- **Systems:** SAP database administration, backup and recovery, incident response, SLA operations
+
+## Experience
+
+**SAP Database Administrator / Backup Lead — Tata Consultancy Services**  
+Enterprise database support, backup and recovery, SLA delivery, incident prioritization, and technical mentoring.
+
+**Operations & Process Lead — Component Manufacturing**  
+Production scheduling, order and delivery coordination, and process improvements.
 
 ## Connect
 
@@ -20,4 +32,4 @@ AI/LLM applications · Backend engineering · REST APIs · Data visualization
 
 ---
 
-*Project status and implementation details are documented in each repository.*
+*For project-specific implementation details and setup, see each repository's documentation.*
