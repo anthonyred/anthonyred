@@ -2,29 +2,43 @@
 
 **Junior AI Engineer | Speech AI · Local LLMs · Multimodal Pipelines**
 
-I build practical AI applications with an emphasis on local-first inference, speech processing, and reliable backend workflows. I bring hands-on Python experience alongside more than four years in enterprise database operations at Tata Consultancy Services.
+I build practical AI applications with a focus on speech processing, privacy-aware inference, and dependable workflows. I bring hands-on Python experience and more than four years in enterprise database operations at Tata Consultancy Services.
 
 ## Featured projects
 
-- [HirePulse AI](https://github.com/anthonyred/HirePulse-AI) — Resume review and semantic ATS matching with PII masking and selectable local or cloud inference. The broader multi-app architecture is documented separately as a planned roadmap.
-- [ShopLedger](https://github.com/anthonyred/ShopLedger) — Billing, inventory, invoicing, and customer ledger application.
-- [GDP Dashboard](https://github.com/anthonyred/gdp-dashboard) — Streamlit data visualization of country GDP.
+### [Session Scribe](https://github.com/anthonyred/Session_Scribe)
+A Windows desktop app that turns event audio and video into reviewed, speaker-organized transcripts. It combines local Whisper and optional NVIDIA Riva transcription, Pyannote diarization, approval and chronological collation, and resumable processing. Its privacy architecture keeps event media aliases separate from names and stores enrolled voice identities and biometrics in an encrypted local vault.
+
+[Architecture and data flow](https://github.com/anthonyred/Session_Scribe/blob/main/docs/architecture.md)
+
+### [HirePulse AI](https://github.com/anthonyred/HirePulse-AI)
+A resume review and job-matching tool with privacy-aware local or cloud inference.
+
+- Masks phone, email, name, and profile URLs before sending text to a cloud model.
+- Switches between local Ollama and Groq inference.
+- Scores resume-to-job overlap with sentence-transformer embeddings and cosine similarity.
+- Produces a 0–100 hiring-bar assessment, line-by-line rewrite suggestions, and targeted 75-word outreach drafts.
+
+[Planned broader platform roadmap](https://github.com/anthonyred/HirePulse-AI/blob/main/PORTFOLIO.md)
+
+### [ShopLedger](https://github.com/anthonyred/ShopLedger)
+Billing, inventory, invoicing, and customer ledger application.
 
 ## Technical focus
 
 - **Languages:** Python, SQL, PowerShell, Bash
-- **Speech and ML:** faster-whisper, PyTorch, Hugging Face, Sentence-Transformers, CUDA
+- **Speech and ML:** faster-whisper, Whisper, PyTorch, Pyannote, Hugging Face, Sentence-Transformers, CUDA
 - **LLM engineering:** Ollama, Groq API, prompt engineering, structured extraction, semantic search, quantization
 - **Backend and data:** FastAPI, Streamlit, MongoDB Atlas, SQLite, Docker
 - **Systems:** SAP database administration, backup and recovery, incident response, SLA operations
 
 ## Experience
 
-**SAP Database Administrator / Backup Lead — Tata Consultancy Services**  
-Enterprise database support, backup and recovery, SLA delivery, incident prioritization, and technical mentoring.
+**Operations & Process Lead — Component Manufacturing, Hyderabad** · Mar 2025–Mar 2026  
+Led production scheduling and order coordination; improved shipment turnaround by 20%.
 
-**Operations & Process Lead — Component Manufacturing**  
-Production scheduling, order and delivery coordination, and process improvements.
+**SAP Database Administrator / Backup Lead — Tata Consultancy Services, Hyderabad** · Nov 2020–Mar 2025  
+Handled 80–120 support tickets weekly with 99%+ SLA adherence, coordinated a 10-person shift, and mentored incoming engineers.
 
 ## Connect
 
@@ -32,4 +46,4 @@ Production scheduling, order and delivery coordination, and process improvements
 
 ---
 
-*For project-specific implementation details and setup, see each repository's documentation.*
+*Project-specific setup and implementation details are documented in each repository.*
