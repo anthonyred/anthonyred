@@ -11,6 +11,9 @@ A Windows desktop app that turns event audio and video into reviewed, speaker-or
 
 [Architecture and data flow](https://github.com/anthonyred/Session_Scribe/blob/main/docs/architecture.md)
 
+### [PII Shield](https://github.com/anthonyred/pii-shield)
+A local Windows GUI and CLI utility for sanitizing DOCX and PDF documents before they are shared. It masks configured personal identifiers, preserves the source document, and writes sanitized copies and a redaction ledger to a centralized local vault.
+
 ### [HirePulse AI](https://github.com/anthonyred/HirePulse-AI)
 A resume review and job-matching tool with privacy-aware local or cloud inference.
 
@@ -26,11 +29,11 @@ Billing, inventory, invoicing, and customer ledger application.
 
 ## Technical focus
 
-- **Languages:** Python, SQL, PowerShell, Bash
+- **Languages:** Python, Rust, SQL, PowerShell, Bash
 - **Speech and ML:** faster-whisper, Whisper, PyTorch, Pyannote, Hugging Face, Sentence-Transformers, CUDA
 - **LLM engineering:** Ollama, Groq API, prompt engineering, structured extraction, semantic search, quantization
 - **Backend and data:** FastAPI, Streamlit, MongoDB Atlas, SQLite, Docker
-- **Systems:** SAP database administration, backup and recovery, incident response, SLA operations
+- **Systems:** local privacy tooling, SAP database administration, backup and recovery, incident response, SLA operations
 
 ## Experience
 
