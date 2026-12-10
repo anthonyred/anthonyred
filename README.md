@@ -6,6 +6,9 @@ I build practical AI applications with a focus on speech processing, privacy-awa
 
 ## Featured projects
 
+### Career OS · Private repository
+A Python workspace for career review and evidence management. It pairs a resume reviewer with a local MongoDB fact vault and cited search over notes and PDFs. The fact vault gates publication on approved claims and qualifying evidence. Private reference PDFs stay local, and a sandbox supports testing with synthetic data.
+
 ### [Session Scribe](https://github.com/anthonyred/Session_Scribe)
 A Windows desktop app that turns event audio and video into reviewed, speaker-organized transcripts. It combines local Whisper and optional NVIDIA Riva transcription, Pyannote diarization, approval and chronological collation, and resumable processing. Its privacy architecture keeps event media aliases separate from names and stores enrolled voice identities and biometrics in an encrypted local vault.
 
